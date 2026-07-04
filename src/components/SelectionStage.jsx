@@ -28,6 +28,11 @@ const items = [
     label: 'Trigger Training',
     url: 'https://triggertraining.antares.ninja',
   },
+    {
+    id: 'lunar-defense',
+    label: 'Lunar Defense - Tower Defense',
+    url: 'https://lunardefense.antares.ninja',
+  },
 ];
 
 function SelectionStage({ enabled }) {
