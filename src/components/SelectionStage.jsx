@@ -11,27 +11,27 @@ const items = [
   {
     id: 'antares-snake',
     label: 'Antares Snake',
-    url: 'https://snake.antares.ninja',
+    url: 'https://snake.antaresworks.com',
   },
   {
     id: 'mm-checkers',
     label: 'MM Checkers',
-    url: 'https://checkers.antares.ninja',
+    url: 'https://checkers.antaresworks.com',
   },
   {
     id: 'galaxy-tetris',
     label: 'Galaxy Tetris',
-    url: 'https://galaxytetris.antares.ninja',
+    url: 'https://galaxytetris.antaresworks.com',
   },
     {
     id: 'trigger-training',
     label: 'Trigger Training',
-    url: 'https://triggertraining.antares.ninja',
+    url: 'https://triggertraining.antaresworks.com',
   },
     {
     id: 'lunar-defense',
     label: 'Lunar Defense - Tower Defense',
-    url: 'https://lunardefense.antares.ninja',
+    url: 'https://lunardefense.antaresworks.com',
   },
 ];
 
